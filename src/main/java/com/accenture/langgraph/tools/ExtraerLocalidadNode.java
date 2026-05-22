@@ -1,5 +1,6 @@
-package com.accenture.langgraph.weather;
+package com.accenture.langgraph.tools;
 
+import com.accenture.langgraph.agent.WeatherAgent;
 import com.accenture.langgraph.core.SharkNode;
 import com.accenture.langgraph.core.SharkState;
 import com.fasterxml.jackson.databind.JsonNode;

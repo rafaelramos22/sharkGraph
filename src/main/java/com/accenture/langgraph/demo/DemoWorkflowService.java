@@ -1,5 +1,6 @@
 package com.accenture.langgraph.demo;
 
+import com.accenture.langgraph.agent.AsistenteGeneralAgent;
 import com.accenture.langgraph.core.SharkGraph;
 import com.accenture.langgraph.core.SharkState;
 import com.accenture.langgraph.memory.InMemoryStateStore;

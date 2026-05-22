@@ -1,7 +1,7 @@
 package com.accenture.langgraph.demo;
 
 import com.accenture.langgraph.memory.InMemoryStateStore;
-import com.accenture.langgraph.weather.WeatherWorkflowService;
+// WeatherWorkflowService esta en el mismo paquete demo, no requiere import
 import org.springframework.stereotype.Service;
 
 import java.util.Scanner;

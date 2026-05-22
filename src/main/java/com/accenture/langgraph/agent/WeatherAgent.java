@@ -1,6 +1,5 @@
-package com.accenture.langgraph.weather;
+package com.accenture.langgraph.agent;
 
-import com.accenture.langgraph.agent.SpringAIAgent;
 import org.springframework.ai.chat.client.ChatClient;
 import org.springframework.stereotype.Component;
 

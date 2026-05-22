@@ -35,7 +35,7 @@ com.accenture.langgraph
 │   └── InMemoryStateStore.java  <- Implementacion en ConcurrentHashMap
 │
 ├── demo/                        <- Ejemplos de uso
-│   ├── AsistenteGeneralAgent.java
+│   ├── AsistenteGeneralAgent.java   <- movido a agent/
 │   └── DemoWorkflowService.java
 │
 └── Main.java                    <- Entry point Spring Boot
